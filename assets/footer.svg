@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="RB TECH INNOVATIONS"><title>RB TECH INNOVATIONS</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6E7B0"/>
+      <stop offset=".45" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#8C6D1F"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFF4C9" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', 'Liberation Serif', serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect x="0" y="0.5" width="900" height="1" fill="url(#goldH)"/>
+  <text x="450.0" y="58" text-anchor="middle" class="serif" font-size="24" letter-spacing="8" fill="url(#gold)">RB TECH INNOVATIONS<tspan font-size="12" dy="-10">®</tspan></text>
+  <text x="450.0" y="86" text-anchor="middle" class="mono" font-size="11" letter-spacing="4" fill="#8A8577">SECURE-BY-DESIGN · CONOCIMIENTO · IMPACTO SOCIAL</text>
+</svg>

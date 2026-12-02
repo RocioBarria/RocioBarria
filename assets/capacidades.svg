@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Capacidades: riesgo, forense, pentesting, desarrollo seguro"><title>Capacidades: riesgo, forense, pentesting, desarrollo seguro</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6E7B0"/>
+      <stop offset=".45" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#8C6D1F"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFF4C9" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', 'Liberation Serif', serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g>
+    <rect x="1" y="1" width="438" height="228" rx="12" fill="#111113" stroke="#3A321D"/>
+    <clipPath id="k0"><rect x="1" y="1" width="438" height="228" rx="12"/></clipPath>
+    <g clip-path="url(#k0)">
+      <rect x="-200" y="0" width="140" height="230" fill="url(#shine)" opacity=".18" transform="skewX(-20)">
+        <animate attributeName="x" values="-200;640" dur="6s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <path d="M12,22 V12 H22" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M418,12 H428 V22" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M12,208 V218 H22" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M418,218 H428 V208" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/>
+    <text x="34" y="58" class="serif" font-size="40" fill="url(#gold)">01</text>
+    <text x="406" y="50" text-anchor="end" class="mono" font-size="11" letter-spacing="3" fill="#8A8577">RIESGO</text>
+    <text x="34" y="94" class="serif" font-size="19" fill="#E6E1D3" font-weight="bold">Análisis de riesgo en ciberdefensa</text>
+    <rect x="34" y="106" width="48" height="1.5" fill="url(#gold)"/>
+    <text x="34" y="132" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Evaluación de superficies de ataque</text><text x="34" y="160" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Modelado de amenazas</text><text x="34" y="188" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Priorización y mitigación</text>
+  </g>
+  <g>
+    <rect x="461" y="1" width="438" height="228" rx="12" fill="#111113" stroke="#3A321D"/>
+    <clipPath id="k1"><rect x="461" y="1" width="438" height="228" rx="12"/></clipPath>
+    <g clip-path="url(#k1)">
+      <rect x="260" y="0" width="140" height="230" fill="url(#shine)" opacity=".18" transform="skewX(-20)">
+        <animate attributeName="x" values="260;1100" dur="6s" begin="1.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <path d="M472,22 V12 H482" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M878,12 H888 V22" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M472,208 V218 H482" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M878,218 H888 V208" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/>
+    <text x="494" y="58" class="serif" font-size="40" fill="url(#gold)">02</text>
+    <text x="866" y="50" text-anchor="end" class="mono" font-size="11" letter-spacing="3" fill="#8A8577">FORENSE</text>
+    <text x="494" y="94" class="serif" font-size="19" fill="#E6E1D3" font-weight="bold">Analista forense</text>
+    <rect x="494" y="106" width="48" height="1.5" fill="url(#gold)"/>
+    <text x="494" y="132" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Adquisición y preservación de evidencia</text><text x="494" y="160" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Cadena de custodia</text><text x="494" y="188" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Reconstrucción de incidentes</text>
+  </g>
+  <g>
+    <rect x="1" y="251" width="438" height="228" rx="12" fill="#111113" stroke="#3A321D"/>
+    <clipPath id="k2"><rect x="1" y="251" width="438" height="228" rx="12"/></clipPath>
+    <g clip-path="url(#k2)">
+      <rect x="-200" y="250" width="140" height="230" fill="url(#shine)" opacity=".18" transform="skewX(-20)">
+        <animate attributeName="x" values="-200;640" dur="6s" begin="2.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <path d="M12,272 V262 H22" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M418,262 H428 V272" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M12,458 V468 H22" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M418,468 H428 V458" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/>
+    <text x="34" y="308" class="serif" font-size="40" fill="url(#gold)">03</text>
+    <text x="406" y="300" text-anchor="end" class="mono" font-size="11" letter-spacing="3" fill="#8A8577">OFENSIVA</text>
+    <text x="34" y="344" class="serif" font-size="19" fill="#E6E1D3" font-weight="bold">Pentesting</text>
+    <rect x="34" y="356" width="48" height="1.5" fill="url(#gold)"/>
+    <text x="34" y="382" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Pruebas de penetración web</text><text x="34" y="410" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Auditoría OWASP Top 10</text><text x="34" y="438" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Hardening y remediación</text>
+  </g>
+  <g>
+    <rect x="461" y="251" width="438" height="228" rx="12" fill="#111113" stroke="#3A321D"/>
+    <clipPath id="k3"><rect x="461" y="251" width="438" height="228" rx="12"/></clipPath>
+    <g clip-path="url(#k3)">
+      <rect x="260" y="250" width="140" height="230" fill="url(#shine)" opacity=".18" transform="skewX(-20)">
+        <animate attributeName="x" values="260;1100" dur="6s" begin="3.5999999999999996s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <path d="M472,272 V262 H482" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M878,262 H888 V272" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M472,458 V468 H482" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/><path d="M878,468 H888 V458" stroke="url(#gold)" stroke-width="1.2" fill="none" opacity="0.8"/>
+    <text x="494" y="308" class="serif" font-size="40" fill="url(#gold)">04</text>
+    <text x="866" y="300" text-anchor="end" class="mono" font-size="11" letter-spacing="3" fill="#8A8577">DESARROLLO</text>
+    <text x="494" y="344" class="serif" font-size="19" fill="#E6E1D3" font-weight="bold">Software Secure-by-Design</text>
+    <rect x="494" y="356" width="48" height="1.5" fill="url(#gold)"/>
+    <text x="494" y="382" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Web y móvil multiplataforma</text><text x="494" y="410" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  APIs REST y contenedores</text><text x="494" y="438" class="serif" font-size="15" fill="#E6E1D3"><tspan fill="#D4AF37">—</tspan>  Integridad y validación de datos</text>
+  </g>
+  <rect x="270.0" y="490" width="360" height="32" rx="16" fill="none" stroke="#D4AF37" stroke-opacity=".55" stroke-dasharray="3 4">
+    <animate attributeName="stroke-dashoffset" values="0;-14" dur="1.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="450.0" y="511" text-anchor="middle" class="mono" font-size="12" letter-spacing="2.5" fill="#D4AF37">+ ANALÍTICA DE DATOS · EN FORMACIÓN</text>
+</svg>
