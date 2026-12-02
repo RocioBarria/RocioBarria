@@ -26,7 +26,7 @@
   <path d="M18,32 V18 H32" stroke="url(#gold)" stroke-width="1.4" fill="none" opacity="1"/><path d="M868,18 H882 V32" stroke="url(#gold)" stroke-width="1.4" fill="none" opacity="1"/><path d="M18,178 V192 H32" stroke="url(#gold)" stroke-width="1.4" fill="none" opacity="1"/><path d="M868,192 H882 V178" stroke="url(#gold)" stroke-width="1.4" fill="none" opacity="1"/>
   <text x="450.0" y="70" text-anchor="middle" class="serif" font-size="30" font-style="italic" fill="url(#gold)">Seguridad que se diseña, no que se parchea.</text>
   <rect x="300.0" y="90" width="300" height="1" fill="url(#goldH)"/>
-  <text x="450.0" y="124" text-anchor="middle" class="serif" font-size="16" fill="#E6E1D3">Desde RB TECH INNOVATIONS® uno el desarrollo de software seguro con el análisis</text>
+  <text x="450.0" y="124" text-anchor="middle" class="serif" font-size="16" fill="#E6E1D3">Desde RB TECH INNOVATIONS uno el desarrollo de software seguro con el análisis</text>
   <text x="450.0" y="148" text-anchor="middle" class="serif" font-size="16" fill="#E6E1D3">de riesgo, el análisis forense y el pentesting para construir sistemas</text>
   <text x="450.0" y="172" text-anchor="middle" class="serif" font-size="16" fill="#E6E1D3">resilientes desde su arquitectura.</text>
 </svg>
